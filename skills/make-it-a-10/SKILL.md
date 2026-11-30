@@ -125,6 +125,28 @@ After the last revision or application, verify the final changed portions with
 the relevant checks. Report remaining limits and keep revised scores projected
 where those checks are incomplete.
 
+## Repeating across areas
+
+When the user asks to take one area to a target score and then move to another,
+apply these rules to each round:
+
+- **Pick an area nobody else is changing.** Before you choose, list other
+  agents' branches, worktrees and uncommitted files. Skip any area they touch.
+  Note in the round's record which areas you skipped and why.
+- **Skip areas that need the owner's taste or pick.** Examples are art, HUD and
+  screen restyles, animation, binding choices and new visible UI. Put them on
+  the owner's list instead of guessing.
+- **Isolate before the first edit.** In a shared checkout, make your own
+  worktree. Never switch branches where another agent is working.
+- **Record each round in one project file**, such as `docs/<plan>.md`. Add
+  the frame, the score table before and after, the fixes made, what pass 2
+  corrected and the blockers. Do not keep the record only in chat.
+- **Land each round before you start the next one.** Run the project's checks
+  and land the branch locally, as its version-control rules allow.
+- **Stop honestly.** When the only remaining blockers are hours of work, another
+  agent's open branch or the owner's decisions, record the real score, name
+  each blocker and move on or stop. Never pad a score to reach the target.
+
 ## 5. Deliver the result
 
 Lead with the top three highest-impact fixes, or fewer when fewer are justified.
