@@ -2,6 +2,8 @@
 
 [Make It a 10](skills/make-it-a-10/SKILL.md) reviews a draft, design, plan, video, or code change in two passes. It scores the work against specific criteria and prioritizes fixes within your budget.
 
+[Break the Internet](skills/break-the-internet/SKILL.md) plans a trailer, teaser, reveal, or release. It diverges without limits, strikes clichés, scores for spread and for selling the project, then shrinks the winners to versions that can be made.
+
 ## Installation
 
 Clone the repository:
@@ -16,17 +18,19 @@ cd mf-skills
 ```sh
 mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/make-it-a-10" ~/.agents/skills/
+ln -s "$PWD/skills/break-the-internet" ~/.agents/skills/
 ```
 
-In a new Codex chat, use `$make-it-a-10` with the work you want reviewed.
+In a new Codex chat, use `$make-it-a-10` with the work you want reviewed. Use `$break-the-internet` when planning a trailer, teaser, or reveal.
 
 ### Claude Code
 
 ```sh
 mkdir -p ~/.claude/skills
 ln -s "$PWD/skills/make-it-a-10" ~/.claude/skills/
+ln -s "$PWD/skills/break-the-internet" ~/.claude/skills/
 ```
 
-In a new Claude Code session, try `/make-it-a-10 Review README.md for a first-time contributor. I have 30 minutes to improve it.`
+In a new Claude Code session, try `/make-it-a-10 Review README.md for a first-time contributor. I have 30 minutes to improve it.` For a reveal, try `/break-the-internet Plan a short-form trailer. The hook is the one thing that is different. I have one weekend and the footage I already have.`
 
-Keep the clone in place. Run `git pull` inside it to update the linked skill.
+Keep the clone in place. Run `git pull` inside it to update the linked skills.
