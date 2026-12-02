@@ -4,6 +4,8 @@
 
 [Break the Internet](skills/break-the-internet/SKILL.md) plans a trailer, teaser, reveal, or release. It diverges without limits, strikes clichés, scores for spread and for selling the project, then shrinks the winners to versions that can be made.
 
+[Skill A/B Test](skills/skill-ab-test/SKILL.md) proves whether an agent skill earns its place. It runs the same frozen task with and without the skill, confirms the skill loaded, scores pass checks, and records keep, revise, or drop. Needs Python 3 for `scripts/score-runs.py`.
+
 ## Installation
 
 Clone the repository:
@@ -19,6 +21,7 @@ cd mf-skills
 mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/make-it-a-10" ~/.agents/skills/
 ln -s "$PWD/skills/break-the-internet" ~/.agents/skills/
+ln -s "$PWD/skills/skill-ab-test" ~/.agents/skills/
 ```
 
 In a new Codex chat, use `$make-it-a-10` with the work you want reviewed. Use `$break-the-internet` when planning a trailer, teaser, or reveal.
@@ -29,6 +32,7 @@ In a new Codex chat, use `$make-it-a-10` with the work you want reviewed. Use `$
 mkdir -p ~/.claude/skills
 ln -s "$PWD/skills/make-it-a-10" ~/.claude/skills/
 ln -s "$PWD/skills/break-the-internet" ~/.claude/skills/
+ln -s "$PWD/skills/skill-ab-test" ~/.claude/skills/
 ```
 
 In a new Claude Code session, try `/make-it-a-10 Review README.md for a first-time contributor. I have 30 minutes to improve it.` For a reveal, try `/break-the-internet Plan a short-form trailer. The hook is the one thing that is different. I have one weekend and the footage I already have.`

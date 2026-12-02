@@ -1,0 +1,3 @@
+interface:
+  display_name: "Skill A/B Test"
+  short_description: "Prove a skill helps: same task with and without it"
