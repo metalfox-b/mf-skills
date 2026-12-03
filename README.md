@@ -42,3 +42,7 @@ ln -s "$PWD/skills/clear-writing" ~/.claude/skills/
 In a new Claude Code session, try `/make-it-a-10 Review README.md for a first-time contributor. I have 30 minutes to improve it.` For a reveal, try `/break-the-internet Plan a short-form trailer. The hook is the one thing that is different. I have one weekend and the footage I already have.`
 
 Keep the clone in place. Run `git pull` inside it to update the linked skills.
+
+## License
+
+Free to use, change, and share under the [MIT License](LICENSE). Keep the license notice, which credits [@metalfox](https://x.com/metalfox) on X. Clear Writing's checker also carries the Clear Voice notice in [`skills/clear-writing/NOTICE.md`](skills/clear-writing/NOTICE.md).
