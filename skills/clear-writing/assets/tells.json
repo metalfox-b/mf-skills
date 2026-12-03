@@ -1,0 +1,712 @@
+{
+ "note": "Regex hints for check.py. Adapted from Clear Voice slop-patterns.json (MIT). Human guidance lives in references/tells.md. Case-insensitive Python regex.",
+ "patterns": [
+  {
+   "id": "delve",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bdelv(e|es|ed|ing)\\b",
+   "hint": "say 'look at', 'cover', or just make the point"
+  },
+  {
+   "id": "tapestry",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\btapestr(y|ies)\\b",
+   "hint": "name the actual parts"
+  },
+  {
+   "id": "landscape-metaphor",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(the|a|an|this|today's|our|your|their|current|competitive|digital|business|tech|technology|media|political|regulatory|evolving|changing|ever-changing|AI|market|hiring|startup|funding)\\s+(\\w+\\s+)?landscape\\b|\\blandscape of\\b",
+   "hint": "name the market, field, or situation"
+  },
+  {
+   "id": "realm",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(in|into|within) the realm of\\b|\\brealms? of possibilit",
+   "hint": "say 'in' or name the field"
+  },
+  {
+   "id": "pivotal",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bpivotal\\b",
+   "hint": "say what it changed"
+  },
+  {
+   "id": "underscore",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bunderscor(e|es|ed|ing)\\b",
+   "hint": "say 'shows' or cut"
+  },
+  {
+   "id": "showcase",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bshowcas(e|es|ed|ing)\\b",
+   "hint": "say 'shows'"
+  },
+  {
+   "id": "leverage-verb",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bleverag(es|ed|ing)\\b|\\bleverage\\s+(our|their|your|the|this|that|these|those|its|his|her|my|existing|new|data|ai|technology|tools?)\\b",
+   "hint": "say 'use'"
+  },
+  {
+   "id": "harness",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bharness(es|ed|ing)?\\s+(the|our|your|their|its)\\b",
+   "hint": "say 'use'"
+  },
+  {
+   "id": "unlock-unleash",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(unlock|unleash)(es|ed|ing|s)?\\b",
+   "hint": "say what becomes possible"
+  },
+  {
+   "id": "elevate",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\belevat(e|es|ed|ing)\\s+(your|our|the|their|this)\\b",
+   "hint": "say 'improve' and how"
+  },
+  {
+   "id": "empower",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bempower(s|ed|ing|ment)?\\b",
+   "hint": "say 'let' or 'help'"
+  },
+  {
+   "id": "foster",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bfoster(s|ed|ing)?\\b",
+   "hint": "say 'build', 'grow', 'encourage'"
+  },
+  {
+   "id": "navigate-metaphor",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bnavigat(e|es|ed|ing)\\s+(\\w+\\s+){0,3}?(complexit|challenge|uncertaint|landscape|world|waters|journey|change)",
+   "hint": "say 'handle' or 'deal with'"
+  },
+  {
+   "id": "embark-journey",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bembark(s|ed|ing)?\\b|\\b(your|our|the|this|a|an|my)\\s+(\\w+\\s+)?journey\\b",
+   "hint": "say 'start'; drop the trip metaphor"
+  },
+  {
+   "id": "testament",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(a|is a|stands as a)\\s+testament\\s+to\\b",
+   "hint": "say 'shows'"
+  },
+  {
+   "id": "paramount",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bparamount\\b",
+   "hint": "say 'most important' or rank it"
+  },
+  {
+   "id": "multifaceted",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bmulti-?faceted\\b",
+   "hint": "name the facets or cut"
+  },
+  {
+   "id": "intricate",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bintricate(ly)?\\b|\\bintricacies\\b",
+   "hint": "say 'complex' and why"
+  },
+  {
+   "id": "ever-evolving",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bever-(evolving|changing|growing|expanding|shifting)\\b",
+   "hint": "cut or give the rate of change"
+  },
+  {
+   "id": "buzz-adjectives",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(robust|seamless(ly)?|cutting-edge|state-of-the-art|game-?chang(er|ing)|revolutioniz(e|es|ed|ing)|transformative|holistic|synerg(y|ies|istic)|best-in-class|world-class|next-level|bleeding-edge|fast-paced)\\b",
+   "hint": "replace with a measurable fact"
+  },
+  {
+   "id": "decor-adjectives",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(vibrant|bustling|nestled|breathtaking|awe-inspiring|meticulous(ly)?|commendable|noteworthy|invaluable)\\b",
+   "hint": "show the detail instead"
+  },
+  {
+   "id": "myriad-plethora",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(a\\s+)?(myriad|plethora)\\b|\\ba (wide|vast|rich|diverse) (array|range|variety) of\\b",
+   "hint": "give the number or say 'many'"
+  },
+  {
+   "id": "cornerstone",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(cornerstone|linchpin|bedrock|beacon|north star)\\b",
+   "hint": "say what it does"
+  },
+  {
+   "id": "interplay",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\binterplay\\b",
+   "hint": "say how one affects the other"
+  },
+  {
+   "id": "resonate",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bresonat(e|es|ed|ing)\\s+with\\b",
+   "hint": "say 'matters to' or what they did"
+  },
+  {
+   "id": "boasts",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bboast(s|ed|ing)?\\b",
+   "hint": "say 'has'"
+  },
+  {
+   "id": "serves-as",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(serves|stands) as\\s+(a|an|the)\\b",
+   "hint": "say 'is'"
+  },
+  {
+   "id": "crucial-role",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bplay(s|ed|ing)?\\s+an?\\s+(crucial|pivotal|vital|key|significant|important|critical|central|instrumental)\\s+role\\b",
+   "hint": "say what it does"
+  },
+  {
+   "id": "deep-dive",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(deep[- ]dive|dive (deep|deeper|into)|let's dive|diving into)\\b",
+   "hint": "cut; start with the content"
+  },
+  {
+   "id": "unpack",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bunpack(s|ed|ing)?\\b",
+   "hint": "say 'explain'"
+  },
+  {
+   "id": "spearhead",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bspearhead(s|ed|ing)?\\b",
+   "hint": "say 'led'"
+  },
+  {
+   "id": "streamline",
+   "category": "vocabulary",
+   "severity": "low",
+   "regex": "\\bstreamlin(e|es|ed|ing)\\b",
+   "hint": "say what got faster or simpler, with a number"
+  },
+  {
+   "id": "supercharge",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\b(supercharg|turbocharg)(e|es|ed|ing)\\b",
+   "hint": "say what improved and by how much"
+  },
+  {
+   "id": "move-the-needle",
+   "category": "vocabulary",
+   "severity": "medium",
+   "regex": "\\bmove the needle\\b|\\bsecret sauce\\b|\\bthe power of\\b|\\blow-hanging fruit\\b|\\bcircle back\\b|\\btouch base\\b",
+   "hint": "say the plain thing"
+  },
+  {
+   "id": "crucial-overuse",
+   "category": "vocabulary",
+   "severity": "low",
+   "regex": "\\b(crucial|vital|essential|critical)\\b",
+   "hint": "check: is it truly required? say why or cut"
+  },
+  {
+   "id": "not-x-its-y",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\b(it'?s|it is|this is|that'?s|that is|this isn'?t|it isn'?t|that isn'?t)\\s+not\\s+(just\\s+|only\\s+|merely\\s+|simply\\s+|about\\s+)?[^.!?;\\n]{1,60}?[,;:\\u2014\\u2013]\\s*(it'?s|it is|this is|that'?s|but)\\b|\\b(isn'?t|aren'?t|wasn'?t)\\s+(just\\s+|only\\s+|merely\\s+|about\\s+)[^.!?\\n]{1,60}?[.,;:\\u2014\\u2013]\\s*(it'?s|they'?re|it was|it is)\\b",
+   "hint": "state the claim directly; drop the contrast setup"
+  },
+  {
+   "id": "not-just-but",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\bnot (just|only|merely) [^.!?\\n]{1,50}?,?\\s+but (also )?",
+   "hint": "keep the stronger half"
+  },
+  {
+   "id": "isnt-about",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\b(isn'?t|is not|wasn'?t|was not) about [^.!?\\n]{1,50}[.!]\\s*(it'?s|it is|it was) about\\b",
+   "hint": "say what it is about"
+  },
+  {
+   "id": "heres-the-thing",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\bhere'?s (the thing|the kicker|the catch|the truth|why (this|that|it) matters|what (you need to know|matters))\\b",
+   "hint": "cut the drumroll; state it"
+  },
+  {
+   "id": "self-answer",
+   "category": "construction",
+   "severity": "high",
+   "regex": "(^|[.!?]\\s+)(the (result|answer|catch|kicker|twist|best part|problem|reason)|why|how|what happened|the takeaway|what does (this|that|it) (mean|look like)( for (you|us|me))?|so what|why does (this|it) matter)\\?(\\s|$)",
+   "hint": "state the result in one sentence"
+  },
+  {
+   "id": "let-that-sink",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\b(let that sink in|read that again|let me say that again|full stop|period\\.)\\b",
+   "hint": "cut"
+  },
+  {
+   "id": "hype-labels",
+   "category": "construction",
+   "severity": "medium",
+   "regex": "\\b(spoiler( alert)?|plot twist|hot take|unpopular opinion|pro tip|real talk|game plan|newsflash)\\s*:",
+   "hint": "cut the label; the content carries itself"
+  },
+  {
+   "id": "truth-is",
+   "category": "construction",
+   "severity": "medium",
+   "regex": "\\b(the truth is|make no mistake|the reality is|simply put|put simply|in other words|needless to say|it goes without saying)\\b",
+   "hint": "cut; start with the claim"
+  },
+  {
+   "id": "whether-youre",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\bwhether you'?re (a|an)\\b[^.!?\\n]{1,60}\\bor (a|an)\\b",
+   "hint": "name the actual reader once"
+  },
+  {
+   "id": "from-x-to-y",
+   "category": "construction",
+   "severity": "medium",
+   "regex": "(^|[.!?]\\s+)from [^,.!?\\n]{2,40} to [^,.!?\\n]{2,40},",
+   "hint": "list the real items or cut the sweep"
+  },
+  {
+   "id": "imagine-world",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\b(imagine (a world|if you could)|what if i told you|picture this|ever wondered)\\b",
+   "hint": "start with the fact"
+  },
+  {
+   "id": "worth-noting",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\b(it'?s|it is) (worth noting|important to note|worth mentioning|crucial to understand|essential to remember)( that)?\\b|\\bnotably,",
+   "hint": "cut; state the point"
+  },
+  {
+   "id": "when-it-comes",
+   "category": "construction",
+   "severity": "medium",
+   "regex": "\\bwhen it comes to\\b|\\bin terms of\\b|\\bat its core\\b|\\bin essence\\b",
+   "hint": "say 'for', 'in', or cut"
+  },
+  {
+   "id": "lets-break",
+   "category": "construction",
+   "severity": "high",
+   "regex": "\\blet'?s (break (it|this) down|unpack|explore|take a (look|closer look)|dive)\\b|\\bin this (post|article|blog|piece|email),? (i|we)('ll| will) (explore|discuss|cover|look at|dive)\\b",
+   "hint": "start with the first real point"
+  },
+  {
+   "id": "connective-stack",
+   "category": "construction",
+   "severity": "low",
+   "regex": "(^|[.!?]\\s+)(moreover|furthermore|additionally|consequently|subsequently|thus|hence|indeed),",
+   "hint": "use 'and', 'so', 'also', or let order carry the logic"
+  },
+  {
+   "id": "fake-balance",
+   "category": "construction",
+   "severity": "medium",
+   "regex": "\\bwhile [^,.!?\\n]{2,50} (has|have|offers?|brings?) (its |their )?(benefits|advantages|merits|strengths),",
+   "hint": "give your actual verdict"
+  },
+  {
+   "id": "and-or",
+   "category": "construction",
+   "severity": "low",
+   "regex": "\\band/or\\b",
+   "hint": "say 'or' or 'or both'"
+  },
+  {
+   "id": "expletive-there",
+   "category": "construction",
+   "severity": "low",
+   "regex": "(^|[.!?]\\s+|\\n)(there (is|are|was|were|'s)|it (is|was|'s) \\w+( \\w+){0,2} (that|to))\\b",
+   "hint": "start with the real subject"
+  },
+  {
+   "id": "todays-world",
+   "category": "opener",
+   "severity": "high",
+   "regex": "\\bin (today'?s|this|an?)\\s+(\\w+[- ]){0,3}(world|age|era|day and age|economy|environment|landscape|climate|market)\\b|\\bin a world where\\b|\\bin an era (of|where)\\b",
+   "hint": "cut; open with the point"
+  },
+  {
+   "id": "announce-hype",
+   "category": "opener",
+   "severity": "high",
+   "regex": "\\b(i'?m|we'?re|i am|we are) (so |super |beyond )?(thrilled|excited|humbled|honored|proud|delighted|pleased) (to|that)\\b",
+   "hint": "state the news itself"
+  },
+  {
+   "id": "key-takeaways",
+   "category": "closer",
+   "severity": "high",
+   "regex": "\\b(\\d+|three|five|top) (key )?(takeaways|lessons i learned|things i learned)\\b|\\bkey takeaways?\\b",
+   "hint": "give the one lesson that matters, as a claim"
+  },
+  {
+   "id": "dive-in",
+   "category": "opener",
+   "severity": "high",
+   "regex": "\\b(let'?s (dive|jump|get) (right )?in|without further ado|buckle up|grab a (coffee|cup)|stick with me|bear with me)\\b",
+   "hint": "cut"
+  },
+  {
+   "id": "hope-finds-you",
+   "category": "opener",
+   "severity": "high",
+   "regex": "\\bi hope (this|my) (email|message|note) finds you( well)?\\b|\\bhope you'?re (doing )?well\\b|\\bi hope you('re| are) (having|doing)\\b|\\bhope all is well\\b",
+   "hint": "cut unless your voice profile keeps it"
+  },
+  {
+   "id": "reaching-out",
+   "category": "opener",
+   "severity": "high",
+   "regex": "\\b(i|we) (just )?wanted to (reach out|touch base|follow up|check in|circle back)\\b|\\bjust (circling|following) (back|up)\\b|\\bi'?m (writing|reaching out) to\\b|\\bper my last email\\b",
+   "hint": "start with the ask"
+  },
+  {
+   "id": "as-you-know",
+   "category": "opener",
+   "severity": "medium",
+   "regex": "(^|[.!?]\\s+)as you (may |might )?(know|be aware|recall)\\b",
+   "hint": "cut; if they know, they know"
+  },
+  {
+   "id": "wrap-up",
+   "category": "closer",
+   "severity": "high",
+   "regex": "(^|[.!?]\\s+|\\n)(in conclusion|in summary|to sum (it )?up|to summarize|all in all|in the end|ultimately|overall|at the end of the day|the bottom line is|long story short|in short|key takeaways?)\\b",
+   "hint": "cut the recap; end on the last new point or the ask"
+  },
+  {
+   "id": "cta-fluff",
+   "category": "closer",
+   "severity": "medium",
+   "regex": "\\b(feel free to|don'?t hesitate to) (reach out|contact|ask|let me know)\\b|\\bhope (this|that) helps\\b|\\bhappy to (help|assist|chat)!?|\\blooking forward to hearing (from you|your thoughts)\\b",
+   "hint": "end with the concrete next step, or nothing"
+  },
+  {
+   "id": "engagement-bait",
+   "category": "closer",
+   "severity": "medium",
+   "regex": "\\b(what do you think|thoughts|agree)\\?\\s*(\\W*\\s*)?$|\\b(drop|share) (your thoughts|a comment)\\b|\\b(like|follow|repost|subscribe) (for more|if you)\\b",
+   "hint": "end on the point; ask only a question you want answered"
+  },
+  {
+   "id": "hype-adjective",
+   "category": "intensifier",
+   "severity": "medium",
+   "regex": "\\b(incredible|amazing|awesome|huge|massive|epic|insane|mind-blowing|unbelievable|game-changer)\\b",
+   "hint": "replace with the fact that impressed you"
+  },
+  {
+   "id": "intensifier",
+   "category": "intensifier",
+   "severity": "medium",
+   "regex": "\\b(truly|incredibly|seamlessly|deeply|absolutely|genuinely|utterly|remarkably|profoundly|undeniably|tremendously|immensely|exceptionally|insanely|massively|super(?=\\s\\w))\\b",
+   "hint": "cut, or replace with a fact"
+  },
+  {
+   "id": "weak-intensifier",
+   "category": "intensifier",
+   "severity": "low",
+   "regex": "\\b(very|really|extremely|highly|literally|totally|definitely|certainly)\\b",
+   "hint": "cut, or use a stronger word"
+  },
+  {
+   "id": "hedge-filler",
+   "category": "hedge",
+   "severity": "low",
+   "regex": "\\b(arguably|essentially|basically|actually|kind of|sort of|somewhat|quite|(?<!would )(?<!'d )(?<!’d )rather(?! than)|a bit|potentially could|may possibly|might possibly|perhaps maybe)\\b",
+   "hint": "keep only real uncertainty"
+  },
+  {
+   "id": "assistant-voice",
+   "category": "warmth",
+   "severity": "high",
+   "regex": "\\b(great question|excellent question|i'?d be (happy|glad|delighted) to|absolutely!|certainly!|of course!|i completely understand|i totally understand|thank you (so much )?for your patience|thanks (so much )?for your patience|after careful consideration|rest assured|i appreciate you reaching out)\\b",
+   "hint": "cut; answer the question"
+  },
+  {
+   "id": "utilize",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\butiliz(e|es|ed|ing|ation)\\b",
+   "hint": "try: use"
+  },
+  {
+   "id": "commence",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bcommenc(e|es|ed|ing|ement)\\b",
+   "hint": "try: start, begin"
+  },
+  {
+   "id": "facilitate",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bfacilitat(e|es|ed|ing)\\b",
+   "hint": "try: help, run, ease"
+  },
+  {
+   "id": "in-order-to",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bin order to\\b",
+   "hint": "try: to"
+  },
+  {
+   "id": "due-to-the-fact",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\b(due to|owing to|in view of|in light of) the fact that\\b",
+   "hint": "try: because"
+  },
+  {
+   "id": "at-this-time",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bat (this|the present) (point in )?time\\b",
+   "hint": "try: now"
+  },
+  {
+   "id": "prior-to",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bprior to\\b",
+   "hint": "try: before"
+  },
+  {
+   "id": "in-the-event",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bin the event (of|that)\\b",
+   "hint": "try: if"
+  },
+  {
+   "id": "in-accordance",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bin accordance with\\b",
+   "hint": "try: under, per, by"
+  },
+  {
+   "id": "a-number-of",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\ba (large |small )?number of\\b",
+   "hint": "try: some, many, or the number"
+  },
+  {
+   "id": "with-regard",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\b(with|in) (regard|regards|reference|respect) to\\b",
+   "hint": "try: about, on"
+  },
+  {
+   "id": "for-the-purpose",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bfor the purpose of\\b",
+   "hint": "try: to, for"
+  },
+  {
+   "id": "in-an-effort",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bin an effort to\\b",
+   "hint": "try: to"
+  },
+  {
+   "id": "ability-to",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\b(is|are) able to\\b|\\b(has|have) the (ability|capability|capacity) to\\b",
+   "hint": "try: can"
+  },
+  {
+   "id": "near-future",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bin the (near|not too distant) future\\b",
+   "hint": "try: soon, or the date"
+  },
+  {
+   "id": "regular-basis",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bon a (regular|daily|weekly|monthly|consistent) basis\\b",
+   "hint": "try: regularly, daily, weekly"
+  },
+  {
+   "id": "endeavor",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bendeavou?r(s|ed|ing)?\\b",
+   "hint": "try: try"
+  },
+  {
+   "id": "ascertain",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bascertain(s|ed|ing)?\\b",
+   "hint": "try: find out, learn"
+  },
+  {
+   "id": "be-advised",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\b(please )?be advised( that)?\\b",
+   "hint": "try: cut"
+  },
+  {
+   "id": "pursuant",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\b(pursuant to|herein|heretofore|herewith|thereof|the undersigned|until such time as|in lieu of|notwithstanding)\\b",
+   "hint": "try: plain word: under, here, I, until, instead of"
+  },
+  {
+   "id": "individuals",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bindividuals\\b",
+   "hint": "try: people"
+  },
+  {
+   "id": "assistance",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bassist(ance)?\\b",
+   "hint": "try: help"
+  },
+  {
+   "id": "sufficient",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bsufficient\\b",
+   "hint": "try: enough"
+  },
+  {
+   "id": "numerous",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bnumerous\\b",
+   "hint": "try: many"
+  },
+  {
+   "id": "subsequent",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bsubsequent(ly)?\\b",
+   "hint": "try: later, next, then"
+  },
+  {
+   "id": "terminate",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bterminat(e|es|ed|ing)\\b",
+   "hint": "try: end, stop"
+  },
+  {
+   "id": "additional",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\badditional\\b",
+   "hint": "try: more, other"
+  },
+  {
+   "id": "approximately",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bapproximately\\b",
+   "hint": "try: about"
+  },
+  {
+   "id": "obtain",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bobtain(s|ed|ing)?\\b",
+   "hint": "try: get"
+  },
+  {
+   "id": "purchase",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bpurchas(e|es|ed|ing)\\b",
+   "hint": "try: buy"
+  },
+  {
+   "id": "require",
+   "category": "formal-swap",
+   "severity": "low",
+   "regex": "\\bhas a requirement for\\b|\\bit is (essential|necessary|required) (that|to)\\b",
+   "hint": "try: must, need"
+  },
+  {
+   "id": "hidden-verb",
+   "category": "formal-swap",
+   "severity": "medium",
+   "regex": "\\b(make|makes|made|making|conduct\\w*|perform\\w*|carr(y|ies|ied) out|give|gives|gave|given|reach\\w*|tak(e|es|en|ing)|took|provid\\w*|achiev\\w*|undertak\\w*|effect)\\s+(an?\\s+|the\\s+)?(\\w+\\s+)?(\\w+(tion|sion|ment|ance|ence)|approval|removal|proposal|arrival|renewal|refusal|denial|decision|review|analysis|assessment|payment|application|improvement)\\b|\\bthe\\s+\\w{4,}(tion|sion|ment|ance|ence)\\s+of\\b",
+   "hint": "use the verb inside the noun: 'make a decision' -> 'decide'"
+  }
+ ]
+}
