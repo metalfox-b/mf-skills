@@ -22,12 +22,13 @@ Works with any harness (Claude Code, Codex, Cursor, T3 Code providers) and any e
 - Judge (model or human) only for what code cannot see, behind a written rubric, scored blind to arm, ideally by a model from a different vendor than the runner (*default*, as in arena's cross-judge).
 - "Looks good" is not a check. Exact-wording checks are too brittle.
 - Add one check that tests what the skill claims to add (e.g. the report quotes the evidence, not "tests passed").
+- Derive every literal expected value directly from the fixture, and dry-run the scorer against a known-good and known-bad sample before launching arm runs.
 
 ## 3. Set up the arms
 - 3+ fresh sessions without the skill, 3+ with (*default* 3; use 5 when results are close). Same model, settings and fixture. No shared memory or earlier chat.
 - One isolated git worktree or temp folder per run (arena's separate-output-dir rule). Run arms interleaved when you can, to spread outages and model drift.
 - Switching the skill per harness (general): skills live in a project or user skills folder. "Without" = the skill directory is not in either place for that run; "with" = it is. Use a throwaway config or home dir per arm if the harness caches skills. Check the harness docs for the exact path.
-- Block leaks into the baseline: `AGENTS.md`/`CLAUDE.md`/rules files, memory, other skills or plugins covering the same ground, and the prompt itself must not name the skill or paste its content. Diff the two arms' config before starting.
+- Block leaks into the baseline: `AGENTS.md`/`CLAUDE.md`/rules files, memory, other skills or plugins covering the same ground, and the prompt itself must not name the skill or paste its content. When a harness reads `~/.agents/skills` in addition to its own config dir, isolate `HOME` as well and verify every tool the task uses runs inside that isolated `HOME` (watch for short Unix socket path limits under deep temp dirs). Diff the two arms' config before starting.
 - Do not reword the prompt for the "with" arm. The skill must trigger from the same prompt a person would type.
 
 ## 4. Confirm the skill loaded (with arm)
