@@ -45,7 +45,7 @@ Stop at the first step that solves the problem:
 4. **Pick the lowest level** (section 2).
 5. **Rule, not story.** Write one positive rule under a short name; put the incident or history in the commit message.
 
-Keep 2–3 safety lines inline for irreversible writes, external sends, or paid spend. Whenever code renames a flag, script, or path a skill teaches, update the skill in the same commit.
+Keep 2–3 safety lines inline for irreversible writes, external sends, or paid spend. Whenever code renames a flag, script, or path a skill teaches, update the skill in the same commit. When moving a skill to a new tool or engine version, re-run its checks first and change a "tested on" claim only where the rerun passed; write "targets X; last checked on Y" for the rest.
 
 ## 4. Check and record
 
