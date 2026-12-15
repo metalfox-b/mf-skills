@@ -14,6 +14,7 @@ Works with any harness (Claude Code, Codex, Cursor, T3 Code providers) and any e
 
 ## 1. Freeze the task
 - One realistic prompt, the kind a person would type, plus a fixture: a git commit or folder snapshot. Never edit either mid-test.
+- Keep the prompt to the terse goal a real user would type; never enumerate the fixture's planted traps or checklist steps in the prompt, or you leak the skill into the baseline and create a false ceiling.
 - Hold out: do not use a task you wrote the skill from, or you measure memory, not help.
 - If the skill ships scripts or templates, they must be absent from the fixture, or the baseline gets them free.
 
@@ -34,6 +35,7 @@ Works with any harness (Claude Code, Codex, Cursor, T3 Code providers) and any e
 ## 4. Confirm the skill loaded (with arm)
 - Some harnesses load only a skill's name and description until the agent opens `SKILL.md` (a [reply to Hinkelmann's article](https://x.com/mehdidotnet/status/2127828160637227272) says Claude Code does; check yours). A run where it never opened scores like "without".
 - Per run, search the transcript or tool log for a read of `<skill>/SKILL.md` (`grep -l '<skill>/SKILL.md' transcript.txt`). No hit = silent miss: discard and re-run (*default* up to 2 re-runs per slot). Report miss counts; many misses mean the description needs work, which is itself a finding.
+- When the skill uses progressive disclosure (`references/*.md`), check transcript hits for those reference files too so silent pointer misses surface.
 - If the skill does not load reliably from the natural prompt, that is the result: revise the description.
 
 ## 5. Score
@@ -55,7 +57,7 @@ Write `evals/<skill>/<YYYY-MM-DD>.md` in the repo that owns the skill: the repor
 - One pair of runs, or only an average.
 - Judge-only scoring, or a judge from the same vendor as the runner.
 - Editing the task, checks or prompt after seeing results.
-- The skill leaking into the baseline via rules, memory, another skill or the fixture.
+- The skill leaking into the baseline via rules, memory, another skill, the fixture, or a prompt that enumerates the fixture's planted traps.
 - Counting a silent miss as a "with" run.
 - Reading tokens or speed as quality.
 - Treating a vendor's or a benchmark's numbers as yours: run it on your task.
