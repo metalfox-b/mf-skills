@@ -22,6 +22,7 @@ It reports byte/line sizes per level (`description`, `SKILL.md`, `references/`, 
 
 - Edit the skill in its source repository (e.g. a shared skills repo or `<repo>/.claude/skills/<name>/`), never inside a symlinked cache or provider install folder.
 - When creating a new skill, place cross-project craft in your shared skills repo and repo-specific workflows in `<repo>/.claude/skills/<name>/` so code and skill update together.
+- A rule for one group of projects goes in each of those projects' own instruction files. Do not propose the user's global instructions for it; those hold only what applies to every project.
 
 ## 2. Levels
 
