@@ -92,38 +92,32 @@ supply the first critic's private deliberations. Have the critic independently:
 5. Correct the plan, scores, and draft. If no correction is needed, explain
    specifically why the first pass holds up.
 
-Raise the standard of scrutiny without resetting the actual scores. A proposed
-draft is not a verified improvement; mark projected scores explicitly until the
-relevant checks establish them.
+Raise scrutiny without resetting actual scores. Keep revised scores projected
+until verification confirms them; on visual, creative, or feel work, a fresh
+Pass-2 critic must score the revised artifact cold against the external bar
+rather than checking off the fix list or grading relative to the old build.
 
-If delegation is unavailable, perform both passes sequentially, save pass 1
-before beginning pass 2, and disclose that both were self-review. Within a tight
-budget, narrow both passes to the most consequential areas and state the limits.
-If two meaningful passes cannot fit, report the incomplete review honestly.
-Add a further pass only when substantial unresolved findings justify it and it
-fits the authorized scope and budget.
+Without delegation, run both passes sequentially, save pass 1 first, and
+disclose self-review. Under a tight budget, narrow to the highest-impact areas
+and state limits; if two passes cannot fit, report the review incomplete. Add a
+third pass only when major unresolved findings fit scope and budget.
 
 ## 4. Prioritize within the budget
 
-Estimate effort in useful units even when no budget is supplied. Distinguish
-the cost of review from the user's cost to implement fixes when relevant.
-Identify estimates as estimates rather than measured results.
+Estimate effort in useful units even without a stated budget, separating review
+cost from implementation cost when relevant, and label estimates explicitly.
 
-Tag fixes **worth the spend**, **if budget allows**, or **skip**. Build the
-funded plan from the highest-impact fixes, with a running total. Reserve about
-15% of an implementation budget for verification when practical. Make the plan
-fit any hard time, cost, or token limit; reduce scope rather than silently exceed
-it. Items outside that limit belong in a clearly excluded **next session** list.
-Ask for author-only facts when essential rather than inventing them.
+Tag fixes **worth the spend**, **if budget allows**, or **skip**, building the
+funded plan from highest impact down with a running total. Reserve ~15% of an
+implementation budget for verification, reduce scope rather than exceed hard
+limits, and list excluded items under **next session**. Ask for essential
+author-only facts instead of inventing them.
 
-Apply or draft the fixes selected as worth the spend. Preserve deliberate
-branding, voice, licensing, sponsorship, and content choices unless changing one
-serves an agreed criterion. Keep roughly the original length unless length is a
-criterion or a specific improvement justifies the change.
-
-After the last revision or application, verify the final changed portions with
-the relevant checks. Report remaining limits and keep revised scores projected
-where those checks are incomplete.
+Apply or draft **worth the spend** fixes while preserving deliberate branding,
+voice, licensing, sponsorship, and length unless an agreed criterion requires a
+change. After the final revision, verify changed portions with the relevant
+checks (cold Pass-2 re-score for visual, creative, or feel work), report
+remaining limits, and keep unverified scores projected.
 
 ## Repeating across areas
 
